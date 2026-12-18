@@ -1,0 +1,4 @@
+# Copy to application-local.properties (gitignored) and fill in. Never commit the real file.
+spring.datasource.password=CHANGE_ME
+# Generate with: openssl rand -base64 64
+app.jwt.secret=CHANGE_ME_LONG_RANDOM_BASE64
